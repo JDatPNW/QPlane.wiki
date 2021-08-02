@@ -86,3 +86,39 @@ Now you can see that wee are using regular QLearn instead of the Double Deep QLe
 
 #### Changing Parameters
 
+Parameter | Default Value | Description | Format
+------------ | ------------- | ------------- | -------------
+logPeriod | 100  | every so many epochs the metrics will be printed into the console | int >0
+savePeriod | 25  | every so many epochs the table/model will be saved to a file | int >0
+pauseDelay | 0.01  | time an action is being applied to the environment | float
+logDecimals | 0  | sets decimals for np.arrays to X for printing | int >=0
+n_epochs | 50_000  | Number of generations | int >0
+n_steps | 1_000  | Number of inputs per generation | int >0
+n_actions | 4  | Number of possible inputs to choose from | int >0
+n_states | 182  | Number of states for non-Deep QLearning | int >0
+gamma | 0.95  | The discount rate - between 0 an 1!  if = 0 then no learning, ! The higher it is the more the new q will factor into the update of the q value | float 0>=1
+lr | 0.0001  | Learning Rate. Deep ~0.0001 / non-Deep ~0.01 - If LR is 0 then the Q value would not update. The higher the value the quicker the agent will adopt the NEW Q value. If lr = 1, the updated value would be exactly be the newly calculated q value, completely ignoring the previous one | float
+epsilon | 1.0  | Starting Epsilon Rate, affects the exploration probability. Will decay | float 0>=1
+decayRate | 0.00001  | Rate at which epsilon will decay per step | float
+epsilonMin | 0.1  | Minimum value at which epsilon will stop decaying  | float 0>=1
+n_epochsBeforeDecay | 10  | number of games to be played before epsilon starts to decay | int >=0
+numOfInputs | 7  | Number of inputs fed to the model | int >0
+stateDepth | 1  | Number of old observations kept for current state. State will consist of s(t) ... s(t_n) | int >0
+minReplayMemSize | 1_000  | min size determines when the replay will start being used | int >0
+replayMemSize | 100_000  | Max size for the replay buffer | int >0
+batchSize | 256  | Batch size for the model | int >0
+updateRate | 5  | update target model every so many episodes | int >0
+loadModel | False  | will load "model.h5" for tf if True (model.npy for non-Deep) | boolean
+loadMemory | False  | will load "memory.pickle" if True | boolean
+loadResults | False  | will load "results.npy" if True | boolean
+jsbRender | False  | will send UDP data to flight gear for rendering if True | boolean
+jsbRealTime | False  | will slow down the physics to portrait real time rendering | boolean
+usePredefinedSeeds | False  | Sets seeds for tf, np and random for more replicable results (not fully replicable due to stochastic environments) | boolean
+saveResultsToPlot | False  | Saves results to png in the experiment folder at runetime | boolean
+saveForAutoReload | False  | Saves and overrides models, results and memory to the root | boolean
+startingVelocity | 60 | The starting velocity at which the plane is reset  | int >0
+startingPitchRange | 10 | The range in which the random starting pitch angle will be selected from  | int >0
+startingRollRange | 15 | The range in which the random starting roll angle will be selected from  | int >0
+randomDesiredState | True  | Set a new state to stabalize towards every episode | boolean
+desiredPitchRange | 5 | The range in which the random desired pitch angle will be selected from  | int >0
+desiredRollRange | 5 | The range in which the random desired pitch angle will be selected from  | int >0
