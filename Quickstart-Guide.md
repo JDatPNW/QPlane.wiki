@@ -122,4 +122,4 @@ startingRollRange | 15 | The range in which the random starting roll angle will 
 randomDesiredState | True  | Set a new state to stabalize towards every episode | boolean
 desiredPitchRange | 5 | The range in which the random desired pitch angle will be selected from  | int >0
 desiredRollRange | 5 | The range in which the random desired pitch angle will be selected from  | int >0
-movingRate | 100  # gives the number by which the moving average will be done, best if n * savePeriod | int
+movingRate | 100  | gives the number by which the moving average will be done, best if n * savePeriod | int
