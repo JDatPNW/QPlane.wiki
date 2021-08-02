@@ -1,4 +1,4 @@
-# Welcome to the QPlane wiki!
+# Welcome to the QPlane Quick Start Guide!
 
 ## This page should help you set up and run QPlane
 
