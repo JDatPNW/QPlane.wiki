@@ -84,6 +84,20 @@ from src.scenarios. sparseAttitudeControlScene import Scene
 
 Now you can see that wee are using regular QLearn instead of the Double Deep QLearning module, sparse rewards instead of the delta module and we are now also using the XPlane Simulator in place of the JSBSim environment.
 
+
+Available modules are:
+
+Environments:
+* jsbsim.JSBSimEnv 
+* xplane.XPlaneEnv
+
+Algorithms:
+* QLearn
+* QDeepLearn
+* QDoubleDeepLearn
+* RandomAgent
+
+
 #### Changing Parameters
 
 Parameter | Default Value | Description | Format
