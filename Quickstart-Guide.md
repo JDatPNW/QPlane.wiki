@@ -137,3 +137,9 @@ randomDesiredState | True  | Set a new state to stabalize towards every episode 
 desiredPitchRange | 5 | The range in which the random desired pitch angle will be selected from  | int >0
 desiredRollRange | 5 | The range in which the random desired pitch angle will be selected from  | int >0
 movingRate | 100  | gives the number by which the moving average will be done, best if n * savePeriod | int >0
+
+
+### VirtualBox Image
+
+A VirtualBox image with QPlane on it can be downloaded [here](https://drive.google.com/drive/folders/1F7yid5Tag2wSSXR7f4Ttkj9JnUPHB7vn?usp=sharing).
+_(Password: jd)_
