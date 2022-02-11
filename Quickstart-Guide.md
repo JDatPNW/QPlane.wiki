@@ -107,8 +107,8 @@ savePeriod | 25  | every so many epochs the table/model will be saved to a file 
 pauseDelay | 0.01  | time an action is being applied to the environment | float
 logDecimals | 0  | sets decimals for np.arrays to X for printing | int >=0
 n_epochs | 50_000  | Number of generations | int >0
-n_steps | 1_000  | Number of inputs per generation | int >0
-n_actions | 4  | Number of possible inputs to choose from | int >0
+n_steps | 1_000  | Number of steps per generation | int >0
+n_actions | 4  | Number of possible actions to choose from | int >0
 n_states | 182  | Number of states for non-Deep QLearning | int >0
 gamma | 0.95  | The discount rate - between 0 an 1!  if = 0 then no learning, ! The higher it is the more the new q will factor into the update of the q value | float 0>=1
 lr | 0.0001  | Learning Rate. Deep ~0.0001 / non-Deep ~0.01 - If LR is 0 then the Q value would not update. The higher the value the quicker the agent will adopt the NEW Q value. If lr = 1, the updated value would be exactly be the newly calculated q value, completely ignoring the previous one | float
