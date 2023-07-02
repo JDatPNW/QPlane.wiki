@@ -143,3 +143,7 @@ movingRate | 100  | gives the number by which the moving average will be done, b
 
 A VirtualBox image with QPlane on it can be downloaded [here](https://drive.google.com/drive/folders/1F7yid5Tag2wSSXR7f4Ttkj9JnUPHB7vn?usp=sharing).
 _(Password: jd)_
+
+
+Grilbreth:
+sbatch -t 7-00:00:00 --nodes=1 --gpus=2 --mem=32G --cpus-per-gpu=2 -A partner qplane.sub
